@@ -264,8 +264,6 @@ async function withVisitorContext(
             firstSource: true,
             firstMedium: true,
             firstCampaign: true,
-            firstContent: true,
-            firstTerm: true,
             firstReferrerDomain: true,
             firstLandingPath: true,
           },
@@ -285,8 +283,6 @@ async function withVisitorContext(
     firstTouchSource: visitor?.firstSource,
     firstTouchMedium: visitor?.firstMedium,
     firstTouchCampaign: visitor?.firstCampaign,
-    firstTouchContent: visitor?.firstContent,
-    firstTouchTerm: visitor?.firstTerm,
     firstTouchReferrerDomain: visitor?.firstReferrerDomain,
     firstLandingPath: visitor?.firstLandingPath,
     firstAt:
